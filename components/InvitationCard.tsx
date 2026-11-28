@@ -47,9 +47,9 @@ export default function InvitationCard() {
           {/* ခေါင်းစဉ် */}
           <motion.h2
             variants={itemVariants}
-            className="text-2xl font-bold tracking-wider text-stone-900 sm:text-3xl"
+            className="text-xl font-bold tracking-wider text-stone-900 sm:text-2xl"
           >
-            မင်္ဂလာဧည့်ခံပွဲ ဖိတ်ကြားလွှာ
+            နှစ်ဖက်မိဘများ နှင့် အတူ
           </motion.h2>
 
           <motion.div
@@ -63,21 +63,24 @@ export default function InvitationCard() {
             className="space-y-1 text-sm text-stone-700 sm:text-base"
           >
             <p className="text-xs text-stone-500 sm:text-sm">
-              မကွေးတိုင်းဒေသကြီး၊ မြိုင်မြို့နယ်၊ ကျောက်ကန်ကျေးရွာနေ
+              (ဦးဝုန်ရှန်းမန်)၊ ဦးလျှန်းရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနန်ဒီမိုဝုန် တို့၏ ညီ/မောင်၊
+            </p>
+            <p className="text-xs text-stone-500 sm:text-sm">
+              မောင်ခန့်ရှန်းမုန် ၏ အကို
             </p>
             <p className="font-semibold text-stone-900">
-              ဦးကောက် + ဒေါ်သိန်းလှိုင် တို့၏သား
-            </p>
-            <p className="text-xs text-stone-600 sm:text-sm">
-              ဦးဇေယျာမိုး + ဒေါ်ခင်စန်းတင့် တို့၏ ညီ
+              ဦးခိုင်ခိုမန် + ဒေါ်ကျင်းလျှန်းဒိမ် တို့၏သား
             </p>
           </motion.div>
 
           {/* သတို့သား အမည် */}
           <motion.div variants={itemVariants} className="my-4">
             <h3 className="text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-              မောင်သိန်းအေးမောင်
+              မောင် ခုပ်လမ်းထွန်း
             </h3>
+            <p className="mt-1 text-xs text-stone-600 sm:text-sm">
+              (အလယ်ရိုးမ ဓမ္မကျမ်းစာကျောင်း ကျောင်းအုပ်ကြီး)
+            </p>
           </motion.div>
 
           <motion.p
@@ -93,40 +96,58 @@ export default function InvitationCard() {
             className="space-y-1 text-sm text-stone-700 sm:text-base"
           >
             <p className="text-xs text-stone-500 sm:text-sm">
-              ရှမ်းပြည်နယ်တောင်ပိုင်း၊ မိုးနဲမြို့နယ်၊ လွိုင်မြေရပ်ကွက်နေ
+              ဦးသော်ပိုင်စိုး + ဒေါ်အိအိလွင် တို့၏ညီမ
             </p>
             <p className="font-semibold text-stone-900">
-              ဦးငယ်ငယ်ထွေး + ဒေါ်ခင်ကြည်ဝင်း တို့၏ သမီး
-            </p>
-            <p className="text-xs text-stone-600 sm:text-sm">
-              စိုင်းညီညီထွေး၏ အမ
+              (ဦးကိုကိုလေး) + ဒေါ်ဇင်မာစိုး တို့၏ သမီး
             </p>
           </motion.div>
 
           {/* သတို့သမီး အမည် */}
           <motion.div variants={itemVariants} className="my-4">
             <h3 className="text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-              နန်းစုမြတ်ထွေး
+              မ ချယ်ရီလွင်
             </h3>
+            <p className="mt-1 text-xs text-stone-600 sm:text-sm">
+              (MTC ဒုတိယနှစ်)
+            </p>
           </motion.div>
 
           {/* ဖိတ်ကြားစာသား */}
           <motion.p
             variants={itemVariants}
-            className="mt-8 text-xs leading-relaxed text-stone-600 sm:text-sm"
+            className="mt-8 text-xs leading-relaxed text-stone-700 sm:text-sm"
           >
-            တို့၏ မင်္ဂလာဧည့်ခံပွဲ အခမ်းအနားသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။
+            တို့၏ ထိမ်းမြားမင်္ဂလာဆောင်ခြင်း အခမ်းအနားသို့ တက်ရောက်အားပေးကြပါရန် နွေးထွေးစွာဖြင့် ဖိတ်ကြားအပ်ပါသည်။
           </motion.p>
 
-          {/* နေ့ရက်နှင့် အချိန် */}
+          {/* ကျမ်းချက် */}
           <motion.div
             variants={itemVariants}
-            className="mt-6 border-t border-stone-200 pt-4 text-xs text-stone-500 sm:text-sm"
+            className="mt-6 rounded-md bg-stone-50 px-4 py-3 text-xs italic leading-relaxed text-stone-600 sm:text-sm"
           >
-            <p className="font-medium text-stone-800">
-              ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက် (စနေနေ့)
+            <p className="mb-1 font-semibold not-italic text-stone-700">
+              ရှင်မဿဲခရစ်ဝင် ၁၉:၆
             </p>
-            <p className="mt-0.5">နံနက် ၆:၀၀ နာရီ မှ ၇:၀၀ နာရီအထိ</p>
+            <p>
+              “ထို့ကြောင့် လင်မယားတို့သည် နှစ်ဦး မဟုတ် တဦးတည်းဖြစ်၏။ ဘုရားသခင်ဘက်စပ်၍ ထမ်းဘိုးတင်တော်မူသောအရာကို လူမခွဲမခွါစေနှင့်ဟု မိန့်တော်မူ၏။”
+            </p>
+          </motion.div>
+
+          {/* နေ့ရက်၊ အချိန်နှင့် နေရာ */}
+          <motion.div
+            variants={itemVariants}
+            className="mt-6 space-y-1 border-t border-stone-200 pt-4 text-xs text-stone-600 sm:text-sm"
+          >
+            <p className="font-semibold text-stone-800">
+              နေ့ရက် - ၀၁. ၀၁. ၂၀၂၇ ( သောကြာနေ့ )
+            </p>
+            <p>အချိန် - နံနက် (၀၉ : ၀၀) နာရီမှ နေ့လည် (၁၂ : ၀၀) နာရီထိ။</p>
+            <p className="pt-1 text-stone-700">
+              နေရာ - ၆၉ x ၂၇ ထောင့်၊ သတ္တမနေ့အသင်းတော်၊
+              <br />
+              ချမ်းအေးသာစံမြို့နယ်၊ မန္တလေးတိုင်း။
+            </p>
           </motion.div>
         </motion.div>
       </div>
