@@ -12,20 +12,20 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 const metadata = {
-    metadataBase: new URL("https://thein-and-nan.vercel.app"),
-    title: "Thein Aye Maung & Nan Su Myat Htwe - Wedding Invitation",
-    description: "ဖိတ်ကြားလွှာ - Thein Aye Maung & Nan Su Myat Htwe တို့၏ မင်္ဂလာဧည့်ခံပွဲ",
+    metadataBase: new URL("https://thawn-and-cherry.vercel.app"),
+    title: "Thawn & Cherry - Wedding Invitation",
+    description: "ဖိတ်ကြားလွှာ - မောင်ခုပ်လမ်းထွန်း & မချယ်ရီလွင် တို့၏ ထိမ်းမြားမင်္ဂလာအခမ်းအနား",
     openGraph: {
-        title: "Thein Aye Maung & Nan Su Myat Htwe - Wedding Invitation",
-        description: "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ ၅ ရက် (စနေနေ့)၊ နံနက် ၆:၀၀ - ၇:၀၀၊ မိုးနဲမြို့။",
-        url: "https://thein-and-nan.vercel.app",
-        siteName: "Thein Aye Maung & Nan Su Myat Htwe Wedding",
+        title: "Thawn & Cherry - Wedding Invitation",
+        description: "၂၀၂၇ ခုနှစ်၊ ဇန်နဝါရီလ ၁ ရက် (သောကြာနေ့)၊ နံနက် ၉:၀၀ - နေ့လယ် ၁၂:၀၀၊ သတ္တမနေ့အသင်းတော်၊ မန္တလေးမြို့။",
+        url: "https://thawn-and-cherry.vercel.app",
+        siteName: "Thawn & Cherry Wedding",
         images: [
             {
                 url: "/wedding-share.jpg",
                 width: 1200,
                 height: 630,
-                alt: "Thein Aye Maung & Nan Su Myat Htwe Wedding Invitation"
+                alt: "Thawn & Cherry Wedding Invitation"
             }
         ],
         locale: "my_MM",
@@ -33,8 +33,8 @@ const metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Thein Aye Maung & Nan Su Myat Htwe - Wedding Invitation",
-        description: "ဖိတ်ကြားလွှာ - Thein Aye Maung & Nan Su Myat Htwe တို့၏ မင်္ဂလာဧည့်ခံပွဲ",
+        title: "Thawn & Cherry - Wedding Invitation",
+        description: "ဖိတ်ကြားလွှာ - မောင်ခုပ်လမ်းထွန်း & မချယ်ရီလွင် တို့၏ ထိမ်းမြားမင်္ဂလာအခမ်းအနား",
         images: [
             "/wedding-share.jpg"
         ]
