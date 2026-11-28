@@ -1,18 +1,26 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Volume2, VolumeX } from "lucide-react";
+import { Disc3 } from "lucide-react";
 
 export default function MusicPlayer() {
   const [isPlaying, setIsPlaying] = useState(false);
+  const [showLabel, setShowLabel] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
 
-    const handlePlay = () => setIsPlaying(true);
-    const handlePause = () => setIsPlaying(false);
+    const handlePlay = () => {
+      setIsPlaying(true);
+      // သီချင်းစဖွင့်ပြီး ၂.၅ စက္ကန့်အကြာတွင် စာသားကို အလိုအလျောက် ခေါက်သိမ်းရန်
+      setTimeout(() => setShowLabel(false), 2500);
+    };
+    const handlePause = () => {
+      setIsPlaying(false);
+      setShowLabel(true);
+    };
 
     audio.addEventListener("play", handlePlay);
     audio.addEventListener("pause", handlePause);
@@ -37,7 +45,7 @@ export default function MusicPlayer() {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-full bg-white/90 px-4 py-2 shadow-lg backdrop-blur-md border border-stone-200">
+    <div className="fixed bottom-4 right-4 z-50 flex items-center gap-2 rounded-full bg-white/85 p-1.5 shadow-md backdrop-blur-md border border-stone-200/80 transition-all duration-300">
       <audio
         id="bg-audio"
         ref={audioRef}
@@ -47,17 +55,19 @@ export default function MusicPlayer() {
         playsInline
       />
 
-      <span className="text-xs font-medium text-stone-700">
-        {isPlaying ? "Playing our song" : "Tap to play our song"}
-      </span>
+      {showLabel && (
+        <span className="pl-2.5 pr-1 text-[11px] font-medium text-stone-700 whitespace-nowrap">
+          {isPlaying ? "မင်္ဂလာတေးသံ ဖွင့်ထားပါသည်" : "မင်္ဂလာတေးသံ နားဆင်ရန်"}
+        </span>
+      )}
 
       <button
         type="button"
         onClick={toggleMusic}
-        className="flex h-10 w-10 items-center justify-center rounded-full bg-[#D4AF37] text-white shadow-md transition hover:scale-105 active:scale-95"
+        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D4AF37] text-white shadow-sm transition hover:scale-105 active:scale-95"
         aria-label="Toggle music"
       >
-        {isPlaying ? <Volume2 size={18} /> : <VolumeX size={18} />}
+        <Disc3 size={18} className={isPlaying ? "animate-spin" : ""} />
       </button>
     </div>
   );

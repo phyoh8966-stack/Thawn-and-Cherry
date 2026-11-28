@@ -324,6 +324,14 @@ img, video {
   top: 1.25rem;
 }
 
+.bottom-4 {
+  bottom: 1rem;
+}
+
+.right-4 {
+  right: 1rem;
+}
+
 .z-10 {
   z-index: 10;
 }
@@ -497,6 +505,10 @@ img, video {
   height: 2.75rem;
 }
 
+.h-9 {
+  height: 2.25rem;
+}
+
 .max-h-\[85vh\] {
   max-height: 85vh;
 }
@@ -549,6 +561,10 @@ img, video {
   width: 2.75rem;
 }
 
+.w-9 {
+  width: 2.25rem;
+}
+
 .min-w-\[3\.6rem\] {
   min-width: 3.6rem;
 }
@@ -587,6 +603,16 @@ img, video {
 
 .shrink-0 {
   flex-shrink: 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: 1s linear infinite spin;
 }
 
 .cursor-pointer {
@@ -708,6 +734,10 @@ img, video {
 
 .overflow-hidden {
   overflow: hidden;
+}
+
+.whitespace-nowrap {
+  white-space: nowrap;
 }
 
 .rounded-2xl {
@@ -964,6 +994,10 @@ img, video {
   background-color: #d4af3780;
 }
 
+.bg-white\/85 {
+  background-color: #ffffffd9;
+}
+
 .bg-cover {
   background-size: cover;
 }
@@ -1016,6 +1050,10 @@ img, video {
 
 .p-8 {
   padding: 2rem;
+}
+
+.p-1\.5 {
+  padding: .375rem;
 }
 
 .px-0 {
@@ -1131,6 +1169,14 @@ img, video {
 
 .pt-6 {
   padding-top: 1.5rem;
+}
+
+.pl-2\.5 {
+  padding-left: .625rem;
+}
+
+.pr-1 {
+  padding-right: .25rem;
 }
 
 .text-center {
@@ -1635,12 +1681,6 @@ body {
 
 .music-playing {
   animation: 5s linear infinite spin;
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
