@@ -2,11 +2,11 @@
 
 import { useMemo } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, MapPin } from "lucide-react";
+import { Heart, MailOpen } from "lucide-react";
 import confetti from "canvas-confetti";
 import CountdownTimer from "@/components/CountdownTimer";
 
-const weddingDate = "2026-12-05T06:00:00+06:30";
+const weddingDate = "2027-01-01T09:00:00+06:30"; // 2027-01-01 9:00 AM (Myanmar Time)
 
 interface HeroProps {
   onOpenInvitation?: () => void;
@@ -24,7 +24,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
     []
   );
 
-function celebrate() {
+  function celebrate() {
     confetti({
       particleCount: 90,
       spread: 65,
@@ -34,7 +34,6 @@ function celebrate() {
 
     const audio = document.getElementById("bg-audio") as HTMLAudioElement | null;
     if (audio) {
-      // 👈 Intro ကျော်ရန် ဤနေရာတွင် စက္ကန့်သတ်မှတ်ပါ (ဥပမာ ၁၅ စက္ကန့်မှ စဖွင့်ရန်) 
       audio.play().catch((err) => console.log("Play error:", err));
     }
 
@@ -76,13 +75,13 @@ function celebrate() {
           Together with our families
         </motion.p>
         <motion.h1
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 0.15 }}
-        className="font-display mt-5 text-[2.6rem] font-light leading-[0.95] tracking-[-0.03em] sm:mt-7 sm:text-7xl md:text-8xl"
-      >
-        Thein Aye Maung <span className="block py-2 text-[1.8rem] italic text-[#D4AF37] sm:text-3xl">&</span> Nan Su Myat Htwe
-      </motion.h1>
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.15 }}
+          className="font-display mt-5 text-[2.6rem] font-light leading-[0.95] tracking-[-0.03em] sm:mt-7 sm:text-7xl md:text-8xl"
+        >
+          Thawn <span className="block py-2 text-[1.8rem] italic text-[#D4AF37] sm:text-3xl">&</span> Cherry
+        </motion.h1>
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -93,21 +92,15 @@ function celebrate() {
           <br />
           AS WE BEGIN OUR FOREVER
         </motion.p>
-       <div className="mt-6 flex flex-col items-center gap-1 text-center text-white/90 sm:mt-9">
-  <p className="text-sm font-medium tracking-wide">
-    ဦးငယ်ငယ်ထွေး + ဒေါ်ခင်ကြည်ဝင်း
-  </p>
-  <p className="text-xs text-white/70">
-    (မယိင်းကုန်စုံဆိုင်)
-  </p>
-  <p className="text-xs text-white/75">
-    လွိုင်မြေရပ်ကွက်၊ မိုးနဲမြို့
-  </p>
-</div>
-        <div className="my-5 h-px w-12 bg-[#D4AF37]/70 sm:my-8" />
+
+        <div className="my-6 flex items-center justify-center gap-3 sm:my-8">
+          <span className="h-[1px] w-10 bg-amber-400/60" />
+          <Heart className="h-4 w-4 fill-amber-400 text-amber-400" />
+          <span className="h-[1px] w-10 bg-amber-400/60" />
+        </div>
 
         <p className="mb-3 text-[10px] uppercase tracking-[0.24em] text-white/70 sm:mb-5">
-        Saturday · 5 December · 2026 · 6:00 AM - 7:00 AM
+          friday · 1 january · 2027 · 9:00 AM - 12:00 PM
         </p>
 
         <CountdownTimer date={weddingDate} />
@@ -115,9 +108,10 @@ function celebrate() {
         {!isOpen && (
           <button
             onClick={celebrate}
-            className="mt-6 inline-flex items-center gap-3 rounded-full border border-white/55 px-7 py-3 text-[10px] font-medium uppercase tracking-[0.18em] transition hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#292524] sm:mt-10"
+            className="group relative mt-7 inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-stone-900/55 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-amber-100 ring-4 ring-white/15 backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-stone-900/80 hover:ring-amber-300/30 active:scale-95 sm:mt-10"
           >
-            Open Invitation <ArrowDown size={14} />
+            <MailOpen className="h-4 w-4 text-amber-200 transition-transform duration-300 group-hover:scale-110" />
+            <span>Open Invitation</span>
           </button>
         )}
       </div>

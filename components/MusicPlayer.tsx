@@ -28,10 +28,6 @@ export default function MusicPlayer() {
     if (!audio) return;
 
     if (audio.paused) {
-      // ၁၀ စက္ကန့်မှ စဖွင့်ရန်
-      if (audio.currentTime < 10) {
-        audio.currentTime = 10;
-      }
       audio.play().catch((err) => {
         console.error("Audio playback error:", err);
       });
@@ -43,8 +39,9 @@ export default function MusicPlayer() {
   return (
     <div className="fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-full bg-white/90 px-4 py-2 shadow-lg backdrop-blur-md border border-stone-200">
       <audio
+        id="bg-audio"
         ref={audioRef}
-        src="/music.mp3?v=thein_nan_v1"
+        src="/music.mp3?v=thawn_cherry_v3"
         loop
         preload="auto"
         playsInline

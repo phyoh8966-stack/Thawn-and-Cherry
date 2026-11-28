@@ -39,10 +39,10 @@ export default function InvitationCard() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="relative rounded-lg border-2 border-stone-800 bg-white px-6 py-12 text-center shadow-md sm:px-12 sm:py-16"
+          className="relative rounded-t-full rounded-b-xl border border-[#D4AF37]/80 bg-white px-6 pt-24 pb-12 text-center shadow-[0_10px_40px_rgba(212,175,55,0.08)] sm:px-12 sm:pt-32 sm:pb-16"
         >
-          {/* အပြင်ဘောင် အလှလိုင်း (Double border effect) */}
-          <div className="pointer-events-none absolute inset-1.5 border border-stone-300" />
+          {/* အတွင်းဘောင် အလှလိုင်း (Double Arch border effect) */}
+          <div className="pointer-events-none absolute inset-2.5 rounded-t-full rounded-b-lg border border-stone-300/80" />
 
           {/* ခေါင်းစဉ် */}
           <motion.h2
@@ -54,7 +54,7 @@ export default function InvitationCard() {
 
           <motion.div
             variants={itemVariants}
-            className="my-6 mx-auto h-0.5 w-12 bg-stone-800"
+            className="my-6 mx-auto h-0.5 w-12 bg-[#D4AF37]"
           />
 
           {/* သတို့သားဘက် အချက်အလက်များ */}
@@ -63,7 +63,7 @@ export default function InvitationCard() {
             className="space-y-1 text-sm text-stone-700 sm:text-base"
           >
             <p className="text-xs text-stone-500 sm:text-sm">
-              (ဦးဝုန်ရှန်းမန်)၊ ဦးလျှန်းရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနန်ဒိမ့်ဝုန် တို့၏ ညီ/မောင်၊
+              (ဦးဝုန်ရှန်းမန်)၊ ဦးလျှန်ရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနန်ဒီမိုဝုန် တို့၏ ညီ/မောင်၊
             </p>
             <p className="text-xs text-stone-500 sm:text-sm">
               မောင်ခန့်ရှန်းမုန် ၏ အကို
