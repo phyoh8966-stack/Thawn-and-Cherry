@@ -9,6 +9,12 @@ const photos = [
   { src: "/gallery-2.jpg", alt: "Wedding Memory 2" },
   { src: "/gallery-3.jpg", alt: "Wedding Memory 3" },
   { src: "/gallery-4.jpg", alt: "Wedding Memory 4" },
+  { src: "/gallery-5.jpg", alt: "Wedding Memory 5" },
+  { src: "/gallery-6.jpg", alt: "Wedding Memory 6" },
+  { src: "/gallery-7.jpg", alt: "Wedding Memory 7" },
+  { src: "/gallery-8.jpg", alt: "Wedding Memory 8" },
+  { src: "/gallery-9.jpg", alt: "Wedding Memory 9" },
+  { src: "/gallery-10.jpg", alt: "Wedding Memory 10" },
 
 ];
 
