@@ -63,7 +63,7 @@ export default function InvitationCard() {
             className="space-y-1 text-sm text-stone-700 sm:text-base"
           >
             <p className="text-xs text-stone-500 sm:text-sm">
-              (ဦးဝုန်ရှန်းမန်)၊ ဦးလျန်းရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနန်ဒိမ့်ဝုန် တို့၏ ညီ/မောင်၊
+              (ဦးဝုန်ရှန်းမန်)၊ ဦးလျန်းရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနိန်ဒိမ့်ဝုန် တို့၏ ညီ/မောင်၊
             </p>
             <p className="text-xs text-stone-500 sm:text-sm">
               မောင်ခန့်ရှန်းမုန် ၏ အကို
