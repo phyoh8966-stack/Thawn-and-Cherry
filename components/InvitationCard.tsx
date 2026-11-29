@@ -236,7 +236,7 @@ export default function InvitationCard() {
               {/* Date, Time, Address */}
               <div className="mt-6 space-y-1 border-t border-stone-200 pt-4 text-xs text-stone-600 sm:text-sm">
                 <p className="font-semibold text-stone-800">
-                  Date: Thursday, 31st December 2026
+                  Date: Friday, 1st January 2027
                 </p>
                 <p>Time: 9:00 AM</p>
                 <p className="pt-1 text-stone-700">
