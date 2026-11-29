@@ -1041,7 +1041,7 @@ function InvitationCard() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                             className: "text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl",
-                                            children: "မောင် ခုပ်လမ်းထွန်း"
+                                            children: "မောင်ခုပ်လမ်းထွန်း"
                                         }, void 0, false, {
                                             fileName: "[project]/components/InvitationCard.tsx",
                                             lineNumber: 121,
@@ -1099,7 +1099,7 @@ function InvitationCard() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                             className: "text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl",
-                                            children: "မ ချယ်ရီလွင်"
+                                            children: "မချယ်ရီလွင်"
                                         }, void 0, false, {
                                             fileName: "[project]/components/InvitationCard.tsx",
                                             lineNumber: 141,

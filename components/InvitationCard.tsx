@@ -119,7 +119,7 @@ export default function InvitationCard() {
 
               <div className="my-4">
                 <h3 className="text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-                  မောင် ခုပ်လမ်းထွန်း
+                  မောင်ခုပ်လမ်းထွန်း
                 </h3>
                 <p className="mt-1 text-xs text-stone-600 sm:text-sm">
                   (အလယ်ရိုးမ ဓမ္မကျမ်းစာကျောင်း ကျောင်းအုပ်ကြီး)
@@ -139,7 +139,7 @@ export default function InvitationCard() {
 
               <div className="my-4">
                 <h3 className="text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-                  မ ချယ်ရီလွင်
+                  မချယ်ရီလွင်
                 </h3>
                 <p className="mt-1 text-xs text-stone-600 sm:text-sm">
                   (MTC ဒုတိယနှစ်)
