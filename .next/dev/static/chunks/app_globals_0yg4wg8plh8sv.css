@@ -369,6 +369,11 @@ img, video {
   margin-bottom: 1.5rem;
 }
 
+.my-2 {
+  margin-top: .5rem;
+  margin-bottom: .5rem;
+}
+
 .mb-1 {
   margin-bottom: .25rem;
 }
@@ -435,6 +440,10 @@ img, video {
 
 .mt-7 {
   margin-top: 1.75rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
 }
 
 .block {
@@ -874,6 +883,10 @@ img, video {
   border-color: rgb(245 245 244 / var(--tw-border-opacity, 1));
 }
 
+.border-\[\#D4AF37\]\/40 {
+  border-color: #d4af3766;
+}
+
 .bg-\[\#292524\] {
   --tw-bg-opacity: 1;
   background-color: rgb(41 37 36 / var(--tw-bg-opacity, 1));
@@ -1056,6 +1069,10 @@ img, video {
   padding: .375rem;
 }
 
+.p-1 {
+  padding: .25rem;
+}
+
 .px-0 {
   padding-left: 0;
   padding-right: 0;
@@ -1129,6 +1146,11 @@ img, video {
 .py-3\.5 {
   padding-top: .875rem;
   padding-bottom: .875rem;
+}
+
+.py-1\.5 {
+  padding-top: .375rem;
+  padding-bottom: .375rem;
 }
 
 .pb-12 {
@@ -1249,6 +1271,11 @@ img, video {
 .text-xs {
   font-size: .75rem;
   line-height: 1rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
 }
 
 .font-bold {
@@ -1759,6 +1786,11 @@ body {
   color: rgb(146 64 14 / var(--tw-text-opacity, 1));
 }
 
+.hover\:text-stone-900:hover {
+  --tw-text-opacity: 1;
+  color: rgb(28 25 23 / var(--tw-text-opacity, 1));
+}
+
 .hover\:shadow-lg:hover {
   --tw-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
   --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
@@ -1958,6 +1990,11 @@ body {
   .sm\:text-sm {
     font-size: .875rem;
     line-height: 1.25rem;
+  }
+
+  .sm\:text-xs {
+    font-size: .75rem;
+    line-height: 1rem;
   }
 
   .sm\:leading-6 {
