@@ -1008,7 +1008,7 @@ function InvitationCard() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "text-xs text-stone-500 sm:text-sm",
-                                            children: "(ဦးဝုန်ရှန်းမန်)၊ ဦးလျှန်ရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနန်ဒီမိုဝုန် တို့၏ ညီ/မောင်၊"
+                                            children: "(ဦးဝုန်ရှန်းမန်)၊ ဦးလျန်းရှန်းအောင် + ဒေါ်ထက်ထက်ကျော် နှင့် မနိန်ဒိမ့်ဝုန် တို့၏ ညီ/မောင်၊"
                                         }, void 0, false, {
                                             fileName: "[project]/components/InvitationCard.tsx",
                                             lineNumber: 109,
@@ -1024,7 +1024,7 @@ function InvitationCard() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "font-semibold text-stone-900",
-                                            children: "ဦးခိုင်ခိုမန် + ဒေါ်ကျင်းလျှန်းဒိမ် တို့၏သား"
+                                            children: "ဦးခိုင်ခိုမန် + ဒေါ်ကျင်းလျန်းဒိမ် တို့၏သား"
                                         }, void 0, false, {
                                             fileName: "[project]/components/InvitationCard.tsx",
                                             lineNumber: 115,
