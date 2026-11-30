@@ -88,7 +88,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
-          className="mt-28 max-w-xs text-[10px] leading-5 tracking-[0.14em] text-white/80 sm:mt-7 sm:text-sm sm:leading-6"
+          className="mt-24 max-w-xs text-[10px] leading-5 tracking-[0.14em] text-white/80 sm:mt-7 sm:text-sm sm:leading-6"
         >
           REQUEST THE PLEASURE OF YOUR COMPANY
           <br />
