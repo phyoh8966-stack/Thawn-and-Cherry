@@ -112,7 +112,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
         {!isOpen && (
           <button
             onClick={celebrate}
-            className="group relative mt-8 inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-stone-900/55 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-amber-100 ring-4 ring-white/15 backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-stone-900/80 hover:ring-amber-300/30 active:scale-95 sm:mt-10"
+            className="group relative mt-15 inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-stone-900/55 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-amber-100 ring-4 ring-white/15 backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-stone-900/80 hover:ring-amber-300/30 active:scale-95 sm:mt-10"
           >
             <MailOpen className="h-4 w-4 text-amber-200 transition-transform duration-300 group-hover:scale-110" />
             <span>Open Invitation</span>
