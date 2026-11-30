@@ -92,7 +92,7 @@ export default function InvitationCard() {
           <div className="pointer-events-none absolute inset-2.5 rounded-t-full rounded-b-lg border border-stone-300/80" />
 
           {lang === "mm" ? (
-            /* ================= မြန်မာ ဖိတ်စာ ================= */
+            /* ================= မြန်မာ ဖိတ်စာ (မူလအတိုင်း) ================= */
             <motion.div
               key="mm"
               initial={{ opacity: 0, x: -25 }}
@@ -172,7 +172,7 @@ export default function InvitationCard() {
               </div>
             </motion.div>
           ) : (
-            /* ================= ENGLISH INVITATION ================= */
+            /* ================= ENGLISH INVITATION (Bride on Top) ================= */
             <motion.div
               key="en"
               initial={{ opacity: 0, x: 25 }}
@@ -183,7 +183,7 @@ export default function InvitationCard() {
                 You are invited to the wedding of
               </p>
               <h2 className="font-display mt-1 text-xl font-bold tracking-wider text-stone-900 sm:text-2xl">
-                THAWN & CHERRY
+                CHERRY & THAWN
               </h2>
               <p className="mt-1 text-xs font-medium uppercase tracking-[0.16em] text-stone-500">
                 Together with their families
@@ -191,7 +191,7 @@ export default function InvitationCard() {
 
               <div className="my-5 mx-auto h-0.5 w-12 bg-[#D4AF37]" />
 
-            {/* Bride */}
+              {/* Bride (Top) */}
               <div className="my-4 space-y-1">
                 <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
                   Cherry Lwin
@@ -203,8 +203,10 @@ export default function InvitationCard() {
                   Younger Sister of U Thaw Paing Soe + Daw Ei Ei Lwin
                 </p>
               </div>
-              
-              {/* Groom */}
+
+              <p className="font-display my-2 text-lg italic text-[#D4AF37]">&</p>
+
+              {/* Groom (Bottom) */}
               <div className="my-4 space-y-1">
                 <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
                   KHUP LAM THAWN
@@ -216,10 +218,6 @@ export default function InvitationCard() {
                   Brother of (U Vung Sian Mang), U Lian Sian Aung + Daw Htet Htet Kyaw, Ma Ning Deih Vung & Mg Khant Sian Mung
                 </p>
               </div>
-
-              <p className="font-display my-2 text-lg italic text-[#D4AF37]">&</p>
-
-              
 
               <p className="mt-6 text-xs leading-relaxed text-stone-700 sm:text-sm">
                 By the grace of God, we joyfully request the honour of your presence to celebrate our wedding and our blessings.
