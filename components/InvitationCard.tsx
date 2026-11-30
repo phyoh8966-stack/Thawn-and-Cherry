@@ -198,7 +198,7 @@ export default function InvitationCard() {
               {/* Bride (Top) */}
               <div className="my-4 space-y-1">
                 <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-                  Cherry Lwin
+                  CHERRY LWIN
                 </h3>
                 <p className="text-xs font-semibold text-stone-800 sm:text-sm">
                   Daughter of (U Ko Ko Lay) + Daw Zin Mar Soe
