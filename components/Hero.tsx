@@ -67,7 +67,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
       ))}
 
       {/* အပေါ်စာသားအစုကို ဆံပင်နားထားပြီး အသည်းပုံလေးကို မျက်နှာကြား အလယ်တည့်တည့်မှာ ထားသည် */}
-      <div className="relative z-10 flex flex-1 flex-col items-center justify-start px-5 pb-10 pt-38 sm:justify-center sm:pb-12 sm:pt-16">
+      <div className="relative z-10 flex flex-1 flex-col items-center justify-start px-5 pb-10 pt-40 sm:justify-center sm:pb-12 sm:pt-16">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
