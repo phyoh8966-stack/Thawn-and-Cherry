@@ -191,6 +191,19 @@ export default function InvitationCard() {
 
               <div className="my-5 mx-auto h-0.5 w-12 bg-[#D4AF37]" />
 
+            {/* Bride */}
+              <div className="my-4 space-y-1">
+                <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
+                  Cherry Lwin
+                </h3>
+                <p className="text-xs font-semibold text-stone-800 sm:text-sm">
+                  Daughter of (U Ko Ko Lay) + Daw Zin Mar Soe
+                </p>
+                <p className="text-[11px] text-stone-500 sm:text-xs">
+                  Younger Sister of U Thaw Paing Soe + Daw Ei Ei Lwin
+                </p>
+              </div>
+              
               {/* Groom */}
               <div className="my-4 space-y-1">
                 <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
@@ -206,18 +219,7 @@ export default function InvitationCard() {
 
               <p className="font-display my-2 text-lg italic text-[#D4AF37]">&</p>
 
-              {/* Bride */}
-              <div className="my-4 space-y-1">
-                <h3 className="font-display text-2xl font-bold tracking-wide text-stone-900 sm:text-3xl">
-                  Cherry Lwin
-                </h3>
-                <p className="text-xs font-semibold text-stone-800 sm:text-sm">
-                  Daughter of (U Ko Ko Lay) + Daw Zin Mar Soe
-                </p>
-                <p className="text-[11px] text-stone-500 sm:text-xs">
-                  Younger Sister of U Thaw Paing Soe + Daw Ei Ei Lwin
-                </p>
-              </div>
+              
 
               <p className="mt-6 text-xs leading-relaxed text-stone-700 sm:text-sm">
                 By the grace of God, we joyfully request the honour of your presence to celebrate our wedding and our blessings.
