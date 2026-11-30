@@ -78,7 +78,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.15 }}
-          className="font-display mt-7 text-[2.6rem] font-light leading-[1.05] tracking-[-0.03em] sm:mt-8 sm:text-7xl md:text-8xl"
+          className="font-display mt-7 text-[2.6rem] font-light leading-[1.05] tracking-[-0.03em] sm:mt-10 sm:text-7xl md:text-8xl"
         >
           Thawn{" "}
           <span className="block py-3 text-[1.8rem] italic text-[#D4AF37] sm:py-3.5 sm:text-3xl">
