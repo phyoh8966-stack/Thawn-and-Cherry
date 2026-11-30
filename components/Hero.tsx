@@ -65,7 +65,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           }}
         />
       ))}
-      <div className="relative z-10 flex flex-1 flex-col items-center justify-end px-5 pb-6 pt-56 sm:justify-center sm:pb-12 sm:pt-16">
+      <div className="relative z-10 flex flex-1 flex-col items-center justify-end px-5 pb-6 pt-72 sm:justify-center sm:pb-12 sm:pt-16">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
