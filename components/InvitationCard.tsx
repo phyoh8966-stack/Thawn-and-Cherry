@@ -182,8 +182,12 @@ export default function InvitationCard() {
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B08C4A]">
                 You are invited to the wedding of
               </p>
-              <h2 className="font-display mt-1 text-xl font-bold tracking-wider text-stone-900 sm:text-2xl">
-                CHERRY & THAWN
+              <h2 className="font-display mt-1 text-xl font-bold leading-snug tracking-wider text-stone-900 sm:text-2xl">
+                CHERRY
+                <span className="block text-base italic text-[#D4AF37] sm:text-lg">
+                  &amp;
+                </span>
+                THAWN
               </h2>
               <p className="mt-1 text-xs font-medium uppercase tracking-[0.16em] text-stone-500">
                 Together with their families
