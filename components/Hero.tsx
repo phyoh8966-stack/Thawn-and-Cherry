@@ -65,7 +65,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           }}
         />
       ))}
-      <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-5 pb-12 pt-16">
+      <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-5 pb-10 pt-14">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -78,30 +78,32 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.15 }}
-          className="font-display mt-5 text-[2.6rem] font-light leading-[0.95] tracking-[-0.03em] sm:mt-7 sm:text-7xl md:text-8xl"
+          className="font-display mt-7 text-[2.6rem] font-light leading-[1.05] tracking-[-0.03em] sm:mt-8 sm:text-7xl md:text-8xl"
         >
-          Thawn <span className="block py-2 text-[1.8rem] italic text-[#D4AF37] sm:text-3xl">&</span> Cherry
+          Thawn{" "}
+          <span className="block py-3 text-[1.8rem] italic text-[#D4AF37] sm:py-3.5 sm:text-3xl">
+            &amp;
+          </span>{" "}
+          Cherry
         </motion.h1>
-
-        {/* Cherry အောက်က စာကြောင်းကို မျက်နှာနဲ့လွတ်အောင် Spacing (mt-28) ခြားထားသည် */}
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
-          className="mt-24 max-w-xs text-[10px] leading-5 tracking-[0.14em] text-white/80 sm:mt-7 sm:text-sm sm:leading-6"
+          className="mt-8 max-w-xs text-[10px] leading-6 tracking-[0.14em] text-white/85 sm:mt-9 sm:text-sm sm:leading-7"
         >
           REQUEST THE PLEASURE OF YOUR COMPANY
           <br />
           AS WE BEGIN OUR FOREVER
         </motion.p>
 
-        <div className="my-5 flex items-center justify-center gap-3 sm:my-8">
+        <div className="my-7 flex items-center justify-center gap-3 sm:my-9">
           <span className="h-[1px] w-10 bg-amber-400/60" />
           <Heart className="h-4 w-4 fill-amber-400 text-amber-400" />
           <span className="h-[1px] w-10 bg-amber-400/60" />
         </div>
 
-        <p className="mb-3 text-[10px] uppercase tracking-[0.24em] text-white/70 sm:mb-5">
+        <p className="mb-5 text-[10px] uppercase tracking-[0.24em] text-white/75 sm:mb-6">
           friday · 1 january · 2027 · 9:00 AM - 12:00 PM
         </p>
 
@@ -110,7 +112,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
         {!isOpen && (
           <button
             onClick={celebrate}
-            className="group relative mt-7 inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-stone-900/55 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-amber-100 ring-4 ring-white/15 backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-stone-900/80 hover:ring-amber-300/30 active:scale-95 sm:mt-10"
+            className="group relative mt-8 inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-stone-900/55 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-amber-100 ring-4 ring-white/15 backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-stone-900/80 hover:ring-amber-300/30 active:scale-95 sm:mt-10"
           >
             <MailOpen className="h-4 w-4 text-amber-200 transition-transform duration-300 group-hover:scale-110" />
             <span>Open Invitation</span>
